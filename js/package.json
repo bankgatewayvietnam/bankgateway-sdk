@@ -1,0 +1,34 @@
+{
+  "name": "bankgateway-sdk",
+  "version": "1.0.0",
+  "description": "SDK chính thức của BankGateway: tra cứu tên chủ tài khoản ngân hàng Việt Nam, lịch sử giao dịch và cổng thanh toán VietQR.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": ["src"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "bankgateway",
+    "vietqr",
+    "napas",
+    "bank lookup",
+    "tra cuu so tai khoan",
+    "vietnam bank api",
+    "payment gateway",
+    "webhook"
+  ],
+  "homepage": "https://developer.bankgateway.vn/api-docs/overview",
+  "repository": { "type": "git", "url": "git+https://github.com/bankgatewayvietnam/bankgateway-sdk.git", "directory": "js" },
+  "bugs": { "url": "https://github.com/bankgatewayvietnam/bankgateway-sdk/issues" },
+  "author": "BankGateway (https://bankgateway.vn)",
+  "license": "MIT"
+}

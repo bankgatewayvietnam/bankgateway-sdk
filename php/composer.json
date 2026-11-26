@@ -1,0 +1,16 @@
+{
+  "name": "bankgateway/bankgateway-sdk",
+  "description": "SDK chính thức của BankGateway: tra cứu tên chủ tài khoản ngân hàng Việt Nam, lịch sử giao dịch và cổng thanh toán VietQR.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["bankgateway", "vietqr", "napas", "bank lookup", "vietnam", "payment gateway"],
+  "homepage": "https://developer.bankgateway.vn/api-docs/overview",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "files": ["src/BankGateway.php"]
+  }
+}

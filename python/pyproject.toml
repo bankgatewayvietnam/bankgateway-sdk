@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bankgateway"
+version = "1.0.0"
+description = "SDK chính thức của BankGateway: tra cứu tên chủ tài khoản ngân hàng Việt Nam, lịch sử giao dịch và cổng thanh toán VietQR."
+readme = "../README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "BankGateway" }]
+keywords = ["bankgateway", "vietqr", "napas", "bank lookup", "vietnam", "payment gateway"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://bankgateway.vn"
+Documentation = "https://developer.bankgateway.vn/api-docs/overview"
+Source = "https://github.com/bankgatewayvietnam/bankgateway-sdk"
